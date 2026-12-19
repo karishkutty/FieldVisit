@@ -1,0 +1,24 @@
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Local assessment notes and recording checklist
+/FIELDVISIT_AUDIT.md
+/FIELDVISIT_FINAL_REPORT.md
+/docs/RECORDING.md
+
+# Local configuration and app data
+.env
+.env.*
+*.db
+*.db-*
+*.apk
+*.aab
+*.log
